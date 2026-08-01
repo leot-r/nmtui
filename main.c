@@ -10,10 +10,13 @@
 // -     Ubuntu     |    Fedora     | 
 // - libncurses-dev | ncurses-devel | 
 
+// TODO
+// - Test on laptop
+
+
 #define HEADER_LINES 2
 #define FOOTER_LINES 1
 #define MAX_LINES 64
-// #define MAX_LINE_LEN 128
 #define DELIM "\n"
 
 void get_password(int rows, char* out, size_t out_size)
